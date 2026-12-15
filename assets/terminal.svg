@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" role="img" aria-label="Terminal intro: Teio, Bachelor of Computer Science student at Multimedia University">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+      <animate attributeName="x1" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <!-- one clip per line; width grows to simulate typing -->
+    <clipPath id="c1"><rect x="30" y="62" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="0.4s" dur="0.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="30" y="88" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="1.2s" dur="1.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="30" y="124" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="2.6s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="30" y="150" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="3.6s" dur="1.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="30" y="186" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="5.4s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c6"><rect x="30" y="212" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="6.4s" dur="1.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c7"><rect x="30" y="248" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="8.0s" dur="0.7s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c8"><rect x="30" y="274" height="26" width="0"><animate attributeName="width" from="0" to="760" begin="8.9s" dur="1.4s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size: 15px; }
+    .prompt { fill: #22c55e; font-weight: 700; }
+    .cmd { fill: #e6edf3; }
+    .out { fill: #8b949e; }
+    .hl { fill: #06b6d4; font-weight: 700; }
+    .pp { fill: #c084fc; font-weight: 700; }
+    .yl { fill: #facc15; }
+    .title { fill: #8b949e; font-family: -apple-system,'Segoe UI',Helvetica,Arial,sans-serif; font-size: 13px; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <!-- window -->
+  <rect x="2" y="2" width="816" height="356" rx="14" fill="url(#bg)" stroke="url(#glow)" stroke-width="2"/>
+  <circle cx="28" cy="26" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="26" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="26" r="6" fill="#27c93f"/>
+  <text x="410" y="30" text-anchor="middle" class="title">teio@mmu: ~</text>
+  <line x1="2" y1="46" x2="818" y2="46" stroke="#30363d"/>
+
+  <g class="mono">
+    <g clip-path="url(#c1)"><text x="32" y="80"><tspan class="prompt">❯ </tspan><tspan class="cmd">whoami</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="32" y="106" class="out">Hi, I'm <tspan class="hl">Teio</tspan> 👋  I build cross-platform software that ships.</text></g>
+
+    <g clip-path="url(#c3)"><text x="32" y="142"><tspan class="prompt">❯ </tspan><tspan class="cmd">cat education.txt</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="32" y="168" class="out">🎓 <tspan class="pp">Bachelor of Computer Science</tspan> @ <tspan class="hl">Multimedia University (MMU)</tspan>, Malaysia</text></g>
+
+    <g clip-path="url(#c5)"><text x="32" y="204"><tspan class="prompt">❯ </tspan><tspan class="cmd">ls ./skills</tspan></text></g>
+    <g clip-path="url(#c6)"><text x="32" y="230" class="yl">desktop-automation/  computer-vision/  full-stack-web/  flutter/  ci-cd/</text></g>
+
+    <g clip-path="url(#c7)"><text x="32" y="266"><tspan class="prompt">❯ </tspan><tspan class="cmd">git log --oneline | wc -l</tspan></text></g>
+    <g clip-path="url(#c8)"><text x="32" y="292" class="out">🚀 900+ commits on UmamusumeAss alone. Building my FYP right now.</text></g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="10.4s" dur="0.01s" fill="freeze"/>
+      <text x="32" y="328"><tspan class="prompt">❯ </tspan></text>
+      <rect class="cursor" x="50" y="315" width="9" height="17" fill="#e6edf3"/>
+    </g>
+  </g>
+</svg>
